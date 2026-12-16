@@ -1,0 +1,31 @@
+{
+  "label": "bundled skill",
+  "synced": "2026-12-16",
+  "include": [
+    "SKILL.md",
+    "LICENSE",
+    "references",
+    "scripts",
+    "assets"
+  ],
+  "files": {
+    "LICENSE": "829f00747d0c95279964a794e8c1c2ddea564e087876eea522d26a7bfd47ebc8",
+    "SKILL.md": "9381d861cc06a6ae4a769a2e8a8c77506f86199a112965dda2a3d1867a6ba70f",
+    "assets/AGENTS.md.template": "e6fbf196d7d81d78ad3b8352e5c39e12f95b5178db9dcf99cddf0a21360df8e4",
+    "assets/CLAUDE.md.template": "e6fbf196d7d81d78ad3b8352e5c39e12f95b5178db9dcf99cddf0a21360df8e4",
+    "assets/DECISIONS.md.template": "2e8d13975476624d18e7fa4d7216f434179cee1c0fe7f4f773f0c8f64354477d",
+    "assets/PROGRESS.md.template": "3402413f86a5433eed7f730d90838665836571143b58854619e0957abdfd6bca",
+    "assets/session-prompt.md": "3673656ee9be74732efd50cd5b9524592114da3b62f880171c9fc9615a899a2c",
+    "references/architecture-decisions.md": "35d5f00579da5a9c550fd79d5ab447b1e86369fb5ae0a55030a5f8025aee58cb",
+    "references/blueprint-template.md": "daf9bcac3be3f317621568f8c0d480fd9917c7383fc40ee1f33db05b78d3d210",
+    "references/code-quality-and-review.md": "57b114a877742d6bfc9acfcf26217a8d48b007108441ccb1754bb7849d791aab",
+    "references/design-minimal.md": "aeb54e2f805598fe686519eef95a0b092d6de887e7f21c2df9795810b5dac4fa",
+    "references/edge-case-catalog.md": "0b9fed6f9a3204cd5dfec6ecb2a576a6fd5e606f173bebe8e75ecf1003253a5b",
+    "references/intake-questions.md": "97dca979b6c03ad7f7b8914081f4f888c76f5014e74860f08ed5b825ce667ee5",
+    "references/research-protocol.md": "6546ed52baebd062d531ffdfeedd5e7e5175d9237a646677b04cfd7c66e04b0d",
+    "references/session-protocol.md": "3d30d17dbe9ac2dd51d4e7ecc7128c37ca76624e47d3b0784de08173e439b10e",
+    "references/stories-ac-tests.md": "eaa732dc22faa6344c98ec2e9aa1cd310f982c6d844df7430eb689461156be97",
+    "references/ux-writing-guide.md": "8f283630c3219b87a880076880a6d97ce08dc57b80721054243de3afa2e85045",
+    "scripts/lint_blueprint.py": "a86a19fe325bbfea630ad0d719df1987cfc14ad49fd753221520289f6d02198d"
+  }
+}

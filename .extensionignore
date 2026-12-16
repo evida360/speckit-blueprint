@@ -1,0 +1,10 @@
+# Development-only files, not copied into projects by `specify extension add`
+.git/
+.github/
+.claude/
+.gitignore
+tests/
+__pycache__/
+*.pyc
+tools/
+docs/
